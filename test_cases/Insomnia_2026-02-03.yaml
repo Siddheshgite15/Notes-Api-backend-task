@@ -1,0 +1,570 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Notes-Api-backend-test
+meta:
+  id: wrk_4f1408e529dd44ec81a72ab25c3679bf
+  created: 1770129461187
+  modified: 1770130317444
+  description: ""
+collection:
+  - url: http://127.0.0.1:5000/notes
+    name: TC1
+    meta:
+      id: req_b2ed77d208c0419db57de55b591099cb
+      created: 1770129461200
+      modified: 1770129870513
+      isPrivate: false
+      description: ""
+      sortKey: -1770129461200
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"hello",
+        	"content":"Hello world!"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC2
+    meta:
+      id: req_ef21b104b10f45018ec718a2065df722
+      created: 1770129553699
+      modified: 1770130167256
+      isPrivate: false
+      description: ""
+      sortKey: -1770129553699
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":" hello2  ",
+        	"content":"  hello world!    "
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC3
+    meta:
+      id: req_385b13a7a3de499d996413e5519ade20
+      created: 1770129629957
+      modified: 1770129879213
+      isPrivate: false
+      description: ""
+      sortKey: -1770129629957
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"content":"hello world!"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC4
+    meta:
+      id: req_84a7f092ec6e43e2b3bb327a5908f835
+      created: 1770129801721
+      modified: 1770129885325
+      isPrivate: false
+      description: ""
+      sortKey: -1770129801721
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"hello"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC5
+    meta:
+      id: req_5116625626504517bf9263ee6cd2fe8b
+      created: 1770129839449
+      modified: 1770129957267
+      isPrivate: false
+      description: ""
+      sortKey: -1770129839449
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"",
+        	"content":"Hello"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC6
+    meta:
+      id: req_e063a4bc52eb4da1a8120c3c3b6f6d58
+      created: 1770129987143
+      modified: 1770130083053
+      isPrivate: false
+      description: ""
+      sortKey: -1770129987143
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"Hello",
+        	"content":""
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC7
+    meta:
+      id: req_0a9e61a77bf74bb5b75f4660a47be8d0
+      created: 1770130089700
+      modified: 1770130142229
+      isPrivate: false
+      description: ""
+      sortKey: -1770130089700
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":" ",
+        	"content":" "
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC8
+    meta:
+      id: req_3e04c9741a10478c944890e0aa4d8692
+      created: 1770130223107
+      modified: 1770130284711
+      isPrivate: false
+      description: ""
+      sortKey: -1770130223107
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"hello",
+        	"content":"Hello world!"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes
+    name: TC9
+    meta:
+      id: req_e85c10fde65a4f4391b71f92bba0d50c
+      created: 1770130392568
+      modified: 1770130547751
+      isPrivate: false
+      description: ""
+      sortKey: -1770130392568
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/1
+    name: TC10
+    meta:
+      id: req_a0c965b8e0124a61b74d95908c810564
+      created: 1770130396224
+      modified: 1770130622634
+      isPrivate: false
+      description: ""
+      sortKey: -1770130396224
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"Meeting",
+        	"content":"Update Task"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/1
+    name: TC11
+    meta:
+      id: req_edc40352e396486eb603a3fdea8b59fb
+      created: 1770130624209
+      modified: 1770131415022
+      isPrivate: false
+      description: ""
+      sortKey: -1770130624209
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"Meeting",
+        	"content":"Objectives"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/1
+    name: TC12
+    meta:
+      id: req_5069cdce0b87419db5ffc9aa61408eac
+      created: 1770130626366
+      modified: 1770130751842
+      isPrivate: false
+      description: ""
+      sortKey: -1770130626366
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"t":"rtrghg",
+        	"contetn":"dgdfgbdfb"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/1
+    name: TC13
+    meta:
+      id: req_c4523d70e2d940e1b2387e6d1a1807bd
+      created: 1770130628390
+      modified: 1770130965014
+      isPrivate: false
+      description: ""
+      sortKey: -1770130628390
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title":"",
+        	"content":""
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=Meeting
+    name: TC14
+    meta:
+      id: req_7ba970d29c894a8d8d0e4701429ecb33
+      created: 1770130630808
+      modified: 1770131179225
+      isPrivate: false
+      description: ""
+      sortKey: -1770130630808
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=Mee
+    name: TC15
+    meta:
+      id: req_ac26a4d0d4134f24baccdd99fb0b2fc2
+      created: 1770131183289
+      modified: 1770131212566
+      isPrivate: false
+      description: ""
+      sortKey: -1770131183289
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=meeting
+    name: TC16
+    meta:
+      id: req_3c720e337b424fadacb58103079b6bf4
+      created: 1770131185478
+      modified: 1770131237457
+      isPrivate: false
+      description: ""
+      sortKey: -1770131185478
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=Objectives
+    name: TC17
+    meta:
+      id: req_fe9d86960adf41efb805eec53ffa75c3
+      created: 1770131187784
+      modified: 1770131427926
+      isPrivate: false
+      description: ""
+      sortKey: -1770131187784
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=random
+    name: TC18
+    meta:
+      id: req_ed2006288c334decb4625e89b3762b29
+      created: 1770131284575
+      modified: 1770131449619
+      isPrivate: false
+      description: ""
+      sortKey: -1770131284575
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:5000/notes/search?q=
+    name: TC19
+    meta:
+      id: req_9df488e013be4037ad6bc04fbf24b574
+      created: 1770131288624
+      modified: 1770131466606
+      isPrivate: false
+      description: ""
+      sortKey: -1770131288624
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.3.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_8779cc76827457d47269b5558302d179070677d4
+    created: 1770129461194
+    modified: 1770129461194
+environments:
+  name: Base Environment
+  meta:
+    id: env_8779cc76827457d47269b5558302d179070677d4
+    created: 1770129461191
+    modified: 1770129461191
+    isPrivate: false
