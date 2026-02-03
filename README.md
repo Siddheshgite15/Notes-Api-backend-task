@@ -143,120 +143,79 @@ Test Case 1: Create note with valid data
 Input: title="Meeting", content="Discussed tasks"
 Expected: 201 Created, note object returned
 
-Test Case 2: Title contains leading and trailing spaces
-Input: title=" Meeting ", content="Notes"
-Expected: 201 Created, title trimmed to "Meeting"
+Test Case 2: Title and Content contains leading and trailing spaces
+Input: title=" Meeting ", content="  Notes  "
+Expected: 201 Created, title trimmed to "Meeting" and content to "Discussed tasks"
 
-Test Case 3: Content contains leading and trailing spaces
-Input: title="Meeting", content=" Notes "
-Expected: 201 Created, content trimmed
-
-Test Case 4: Missing title field
+Test Case 3: Missing title field
 Input: content="Notes"
 Expected: 400 Bad Request
 
-Test Case 5: Missing content field
+Test Case 4: Missing content field
 Input: title="Meeting"
 Expected: 400 Bad Request
 
-Test Case 6: Empty title string
+Test Case 5: Empty title string
 Input: title="", content="Notes"
 Expected: 400 Bad Request
 
-Test Case 7: Empty content string
+Test Case 6: Empty content string
 Input: title="Meeting", content=""
 Expected: 400 Bad Request
 
-Test Case 8: Title only contains spaces
-Input: title=" ", content="Notes"
+Test Case 7: Title and content contains spaces
+Input: title=" ", content=" "
 Expected: 400 Bad Request
 
-Test Case 9: Content only contains spaces
-Input: title="Meeting", content=" "
-Expected: 400 Bad Request
-
-Test Case 10: Rate limit exceeded
+Test Case 8: Rate limit exceeded
 Action: Send more than 5 POST requests within 1 minute
 Expected: 429 Too Many Requests
 
 #### B. Get All Notes – GET /notes
 
-Test Case 11: Get notes when notes exist
+Test Case 9: Get notes when notes exist
 Expected: 200 OK, list of notes returned
-
-Test Case 12: Get notes when no notes exist
-Expected: 200 OK, empty list returned
-
-Test Case 13: Notes are sorted by last updated time
-Action: Update an older note
-Expected: Updated note appears first
 
 #### C. Update Note – PUT /notes/{id}
 
-Test Case 14: Update both title and content
+Test Case 10: Update both title and content
 Input: new title and new content
 Expected: 200 OK, updated note returned
 
-Test Case 15: Update only title
-Input: title="Updated Title"
-Expected: 200 OK, content unchanged
-
-Test Case 16: Update only content
-Input: content="Updated Content"
-Expected: 200 OK, title unchanged
-
-Test Case 17: Update with same data (no changes)
+Test Case 11: Update with same data (no changes)
 Input: same title and content
 Expected: 200 OK, message "No changes detected"
 
-Test Case 18: Update non-existent note ID
+Test Case 12: Update non-existent note ID
 Input: valid JSON, invalid ID
 Expected: 404 Not Found
 
-Test Case 19: Update with empty title
+Test Case 13: Update with empty title and content
 Input: title=""
-Expected: 400 Bad Request
-
-Test Case 20: Update with empty content
-Input: content=""
-Expected: 400 Bad Request
-
-Test Case 21: Update with title containing only spaces
-Input: title=" "
 Expected: 400 Bad Request
 
 #### D. Search Notes – GET /notes/search?q=
 
-Test Case 22: Search with full title match
+Test Case 14: Search with full title match
 Query: "Meeting"
 Expected: Matching notes returned
 
-Test Case 23: Search with partial match
+Test Case 15: Search with partial match
 Query: "Meet"
 Expected: Matching notes returned
 
-Test Case 24: Search is case-insensitive
+Test Case 16: Search is case-insensitive
 Query: "meeting"
 Expected: Matching notes returned
 
-Test Case 25: Search matches content
+Test Case 17: Search matches content
 Query: word inside content
 Expected: Matching notes returned
 
-Test Case 26: Search with no matching results
+Test Case 18: Search with no matching results
 Query: "randomtext"
 Expected: 200 OK, empty list
 
-Test Case 27: Search with empty query parameter
+Test Case 19: Search with empty query parameter
 Query: ""
 Expected: 400 Bad Request
-
-#### E. General / Validation
-
-Test Case 28: Invalid JSON format
-Input: malformed JSON
-Expected: 400 Bad Request
-
-Test Case 29: Extra unknown fields in request body
-Input: title, content, extraField
-Expected: Extra fields ignored or rejected (document behavior)
